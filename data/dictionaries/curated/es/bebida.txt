@@ -1,0 +1,130 @@
+Agua
+Agua con gas
+Zumo
+Zumo de naranja
+Limonada
+Naranjada
+Horchata
+Granizado
+Batido
+Smoothie
+Café
+Café con leche
+Cortado
+Capuchino
+Latte
+Espresso
+Americano
+Carajillo
+Moka
+Descafeinado
+Té
+Té verde
+Té negro
+Té rojo
+Té blanco
+Manzanilla
+Tila
+Menta poleo
+Poleo
+Rooibos
+Mate
+Chocolate caliente
+Chocolate a la taza
+Cola Cao
+Cacao
+Leche
+Leche merengada
+Yogur líquido
+Kéfir
+Refresco
+Gaseosa
+Cola
+Fanta
+Sprite
+Kas
+Tónica
+Ginger ale
+Bitter
+Vermut
+Sangría
+Tinto de verano
+Clara
+Cerveza
+Caña
+Jarra
+Quinto
+Tercio
+Mahou
+Alhambra
+Cruzcampo
+San Miguel
+Ambar
+Estrella Galicia
+Voll Damm
+Moritz
+Heineken
+Corona
+Guinness
+Paulaner
+Erdinger
+Vino
+Vino tinto
+Vino blanco
+Vino rosado
+Rioja
+Ribera del Duero
+Toro
+Priorat
+Rías Baixas
+Albariño
+Rueda
+Verdejo
+Cava
+Champán
+Prosecco
+Txakoli
+Sidra
+Sidra asturiana
+Sagardoa
+Calvados
+Coñac
+Brandy
+Whisky
+Whisky escocés
+Bourbon
+Ron
+Aguardiente
+Orujo
+Pacharán
+Anís
+Licor
+Crema de orujo
+Baileys
+Amaretto
+Cointreau
+Granadina
+Jägermeister
+Campari
+Aperol
+Ginebra
+Gin tonic
+Vodka
+Tequila
+Mezcal
+Pisco
+Cachaça
+Caipiriña
+Mojito
+Daiquiri
+Margarita
+Piña colada
+San Francisco
+Bloody Mary
+Cubalibre
+Martini
+Manhattan
+Negroni
+Old Fashioned
+Moscow Mule
+Pisco sour

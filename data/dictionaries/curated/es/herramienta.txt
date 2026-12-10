@@ -1,0 +1,130 @@
+Martillo
+Maza
+Maceta
+Almádena
+Mazo
+Destornillador
+Llave inglesa
+Llave fija
+Llave Allen
+Llave Torx
+Alicates
+Alicates de corte
+Alicates de punta
+Tenazas
+Tenaza rusa
+Mordaza
+Sargento
+Gato
+Tornillo de banco
+Sierra
+Serrucho
+Sierra de calar
+Caladora
+Sierra circular
+Sierra de cinta
+Sierra de mano
+Segueta
+Arco de sierra
+Lima
+Escofina
+Grosor
+Cepillo
+Garlopa
+Formón
+Gubia
+Escoplo
+Punzón
+Buril
+Taladro
+Berbiquí
+Barrena
+Atornillador
+Taladradora
+Amoladora
+Radial
+Lijadora
+Pulidora
+Fresadora
+Torno
+Soldador
+Soplete
+Pistola calor
+Pistola silicona
+Remachadora
+Grapadora
+Clavadora
+Nivel
+Nivel de burbuja
+Nivel láser
+Plomada
+Escuadra
+Cartabón
+Regla
+Metro
+Cinta métrica
+Flexómetro
+Calibre
+Pie de rey
+Micrómetro
+Compás
+Transportador
+Lápiz carpintero
+Marcador
+Tiralíneas
+Bota de marking
+Hacha
+Hachuela
+Azada
+Azadón
+Pala
+Pala cuadrada
+Pala redonda
+Pico
+Piqueta
+Alcotana
+Rastrillo
+Escoba jardín
+Horca
+Bieldo
+Tijeras podar
+Tijeras seto
+Cortasetos
+Motosierra
+Desbrozadora
+Cortacésped
+Cortabordes
+Soplador
+Aspirador jardín
+Motoazada
+Motocultor
+Carretilla
+Capazo
+Cubo
+Regadera
+Manguera
+Aspersor
+Difusor
+Pulverizador
+Sulfatadora
+Escalera
+Escalera tijera
+Andamio
+Borriqueta
+Caballete
+Banco trabajo
+Mesa trabajo
+Caja herramientas
+Maletín
+Cinturón herramientas
+Guantes
+Gafas protección
+Mascarilla
+Casco
+Protectores oído
+Rodilleras
+Botas seguridad
+Mono trabajo
+Buzo
+Delantal cuero
+Electrodos

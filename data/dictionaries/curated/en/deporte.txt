@@ -1,0 +1,130 @@
+Football
+Soccer
+Basketball
+Tennis
+Padel
+Badminton
+Squash
+Handball
+Pelota
+Bowls
+Billiards
+Darts
+Chess
+Golf
+Table tennis
+Ping pong
+Swimming
+Water polo
+Diving
+Snorkeling
+Scuba diving
+Surfing
+Bodyboard
+Kitesurf
+Windsurf
+Sailing
+Rowing
+Canoeing
+Kayak
+Paddle surf
+Motorboating
+Water skiing
+Wakeboard
+Athletics
+Marathon
+Half marathon
+Cross country
+Trail
+Hiking
+Racewalking
+Sprint
+Hurdles
+Relays
+Long jump
+High jump
+Shot put
+Javelin
+Discus
+Hammer throw
+Decathlon
+Heptathlon
+Triathlon
+Duathlon
+Cycling
+Road cycling
+Mountain biking
+Track cycling
+BMX
+Trial
+Downhill
+Enduro
+Gymnastics
+Rhythmic gymnastics
+Weightlifting
+Powerlifting
+Bodybuilding
+Fitness
+CrossFit
+Yoga
+Pilates
+Spinning
+Zumba
+Aerobics
+Boxing
+Judo
+Karate
+Taekwondo
+Kung fu
+Aikido
+Jiu jitsu
+Muay Thai
+Kickboxing
+Freestyle wrestling
+Greco-Roman wrestling
+Sumo
+Fencing
+Foil
+Epee
+Sabre
+Volleyball
+Beach volleyball
+Rugby
+Baseball
+Softball
+Hockey
+Field hockey
+Ice hockey
+Cricket
+American football
+Lacrosse
+Netball
+Skating
+Figure skating
+Curling
+Bobsleigh
+Luge
+Skeleton
+Biathlon
+Ski jumping
+Cross-country skiing
+Alpine skiing
+Telemark
+Snowboard
+Mountaineering
+Climbing
+Bouldering
+Abseiling
+Canyoning
+Caving
+Orienteering
+Motorcycling
+Speedway
+Motocross
+Supermotard
+Karting
+Motorsport
+Formula 1
+Rally
+Dakar
+NASCAR

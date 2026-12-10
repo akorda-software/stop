@@ -1,0 +1,130 @@
+Manzana
+Pera
+Membrillo
+Níspero
+Ciruela
+Cereza
+Melocotón
+Albaricoque
+Nectarina
+Endrina
+Almendra
+Avellana
+Nuez
+Castaña
+Higo
+Mora
+Granada
+Caqui
+Mango
+Papaya
+Aguacate
+Chirimoya
+Guayaba
+Naranja
+Mandarina
+Limón
+Lima
+Pomelo
+Kumquat
+Uva
+Moscatel
+Fresa
+Frambuesa
+Arándano
+Grosella
+Zarzamora
+Saúco
+Lichi
+Maracuyá
+Granadilla
+Pitahaya
+Zapote
+Mamey
+Tamarindo
+Plátano
+Banana
+Coco
+Kiwi
+Melón
+Sandía
+Piña
+Feijoa
+Carambola
+Rambután
+Mangostán
+Nuez de Brasil
+Macadamia
+Piñón
+Dátil
+Higo chumbo
+Tuna
+Paraguayo
+Pavía
+Guinda
+Picota
+Grosella negra
+Casis
+Uva pasa
+Sultana
+Orejón
+Ciruela pasa
+Higo seco
+Pistacho
+Anacardo
+Marañón
+Jocote
+Chicozapote
+Zapote negro
+Zapote blanco
+Níspero japonés
+Acerola
+Pitanga
+Jaboticaba
+Arazá
+Ubajay
+Grumichama
+Guabiyú
+Lima dulce
+Lima ácida
+Cidro
+Mano de Buda
+Calamondín
+Clementina
+Satsuma
+Tangelo
+Mineola
+Naranja amarga
+Naranja dulce
+Naranja sanguina
+Sanguina
+Pomelo rosado
+Toronja
+Manzana verde
+Manzana roja
+Manzana golden
+Reineta
+Pera conferencia
+Pera blanquilla
+Pera ercolini
+Tomate
+Pimiento
+Pimiento rojo
+Pimiento verde
+Pimiento del piquillo
+Pimiento de padrón
+Guindilla
+Chile
+Jalapeño
+Habanero
+Cebolla
+Cebolleta
+Calçot
+Ajo
+Ajo tierno
+Puerro
+Zanahoria
+Nabo
+Chirivía
+Rábano
+Rabanito

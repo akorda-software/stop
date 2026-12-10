@@ -1,0 +1,130 @@
+Madrid
+Paris
+London
+Rome
+Berlin
+Vienna
+Prague
+Budapest
+Warsaw
+Amsterdam
+Brussels
+Dublin
+Stockholm
+Oslo
+Helsinki
+Copenhagen
+Reykjavik
+Tallinn
+Riga
+Vilnius
+Minsk
+Kyiv
+Chisinau
+Bucharest
+Sofia
+Belgrade
+Zagreb
+Ljubljana
+Sarajevo
+Skopje
+Tirana
+Athens
+Nicosia
+Valletta
+Monaco
+Vaduz
+San Marino
+Andorra la Vella
+Bern
+Luxembourg
+Lisbon
+Lima
+Bogota
+Buenos Aires
+Santiago
+Montevideo
+Asuncion
+La Paz
+Sucre
+Quito
+Caracas
+Brasilia
+Rio de Janeiro
+San Salvador
+Tegucigalpa
+Managua
+San Jose
+Panama
+Havana
+Santo Domingo
+Port au Prince
+Kingston
+San Juan
+Basseterre
+Roseau
+Castries
+Bridgetown
+Port of Spain
+Paramaribo
+Georgetown
+Cayenne
+Belize
+Belmopan
+Guatemala City
+Nassau
+Washington
+Ottawa
+Mexico City
+Beijing
+Tokyo
+Seoul
+New Delhi
+Islamabad
+Dhaka
+Bangkok
+Hanoi
+Jakarta
+Kuala Lumpur
+Singapore
+Ulaanbaatar
+Kathmandu
+Colombo
+Thimphu
+Male
+Rangoon
+Phnom Penh
+Vientiane
+Dili
+Bandar Seri Begawan
+Manila
+Taipei
+Riyadh
+Abu Dhabi
+Doha
+Kuwait City
+Manama
+Muscat
+Sanaa
+Baghdad
+Tehran
+Damascus
+Beirut
+Amman
+Jerusalem
+Tel Aviv
+Cairo
+Khartoum
+Addis Ababa
+Nairobi
+Kampala
+Kigali
+Dodoma
+Lilongwe
+Lusaka
+Harare
+Gaborone
+Windhoek
+Pretoria
+Cape Town
+Bloemfontein

@@ -1,0 +1,130 @@
+Spain
+Portugal
+France
+Italy
+Germany
+United Kingdom
+Ireland
+Netherlands
+Belgium
+Luxembourg
+Switzerland
+Austria
+Poland
+Czechia
+Slovakia
+Hungary
+Romania
+Bulgaria
+Greece
+Turkey
+Cyprus
+Malta
+Albania
+Croatia
+Slovenia
+Bosnia
+Serbia
+Montenegro
+Macedonia
+Kosovo
+Moldova
+Ukraine
+Belarus
+Russia
+Lithuania
+Latvia
+Estonia
+Finland
+Sweden
+Norway
+Denmark
+Iceland
+Andorra
+Monaco
+San Marino
+Vatican
+Liechtenstein
+Georgia
+Armenia
+Azerbaijan
+Kazakhstan
+Uzbekistan
+Turkmenistan
+Kyrgyzstan
+Tajikistan
+Afghanistan
+Pakistan
+India
+Nepal
+Bhutan
+Bangladesh
+Sri Lanka
+Maldives
+Myanmar
+Thailand
+Laos
+Cambodia
+Vietnam
+Malaysia
+Singapore
+Indonesia
+Philippines
+Brunei
+Timor
+Taiwan
+Mongolia
+China
+South Korea
+North Korea
+Japan
+Iran
+Iraq
+Syria
+Lebanon
+Israel
+Jordan
+Saudi Arabia
+Yemen
+Oman
+United Arab Emirates
+Qatar
+Bahrain
+Kuwait
+Morocco
+Algeria
+Tunisia
+Libya
+Egypt
+Sudan
+South Sudan
+Chad
+Niger
+Mali
+Mauritania
+Senegal
+Gambia
+Guinea Bissau
+Guinea
+Sierra Leone
+Liberia
+Ivory Coast
+Burkina Faso
+Ghana
+Togo
+Benin
+Nigeria
+Cameroon
+Equatorial Guinea
+Sao Tome
+Gabon
+Congo
+Central African Republic
+Ethiopia
+Eritrea
+Djibouti
+Somalia
+Kenya
+Uganda
+Rwanda
+Burundi

@@ -1,0 +1,130 @@
+Fútbol
+Fútbol sala
+Fútbol playa
+Baloncesto
+Tenis
+Pádel
+Bádminton
+Squash
+Frontón
+Pelota vasca
+Petanca
+Bolos
+Billar
+Dardos
+Ajedrez
+Golf
+Minigolf
+Croquet
+Tenis de mesa
+Ping pong
+Natación
+Waterpolo
+Saltos
+Natación sincronizada
+Buceo
+Apnea
+Surf
+Bodyboard
+Kitesurf
+Windsurf
+Vela
+Remo
+Piragüismo
+Kayak
+Paddle surf
+Motonáutica
+Esquí acuático
+Wakeboard
+Atletismo
+Maratón
+Media maratón
+Cross
+Trail
+Senderismo
+Marcha
+Velocidad
+Vallas
+Relevos
+Salto de longitud
+Salto de altura
+Lanzamiento de peso
+Lanzamiento de jabalina
+Lanzamiento de disco
+Lanzamiento de martillo
+Decatlón
+Heptatlón
+Triatlón
+Duatlón
+Ciclismo
+Ciclismo en ruta
+BTT
+Ciclismo en pista
+BMX
+Trial
+Downhill
+Enduro
+Gimnasia
+Gimnasia rítmica
+Gimnasia artística
+Halterofilia
+Powerlifting
+Culturismo
+Fitness
+Crossfit
+Yoga
+Pilates
+Spinning
+Zumba
+Aeróbic
+Boxeo
+Judo
+Kárate
+Taekwondo
+Kung fu
+Aikido
+Jiu jitsu
+Muay thai
+Kickboxing
+Lucha libre
+Lucha grecorromana
+Sumo
+Esgrima
+Florete
+Espada
+Sable
+Balonmano
+Voleibol
+Vóley playa
+Rugby
+Béisbol
+Sóftbol
+Hockey
+Hockey hierba
+Hockey hielo
+Críquet
+Fútbol americano
+Lacrosse
+Netball
+Patinaje
+Patinaje artístico
+Curling
+Bobsleigh
+Luge
+Skeleton
+Biatlón
+Salto de esquí
+Esquí de fondo
+Esquí alpino
+Telemark
+Snowboard
+Alpinismo
+Escalada
+Búlder
+Vía ferrata
+Rápel
+Barranquismo
+Espeleología
+Orientación
+Motociclismo
+Motocross

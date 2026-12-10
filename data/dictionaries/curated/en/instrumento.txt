@@ -1,0 +1,97 @@
+Guitar
+Spanish guitar
+Electric guitar
+Acoustic guitar
+Bass
+Electric bass
+Piano
+Electric piano
+Organ
+Hammond organ
+Synthesizer
+Keyboard
+Harpsichord
+Celesta
+Accordion
+Bandoneon
+Concertina
+Harmonica
+Melodica
+Violin
+Viola
+Cello
+Double bass
+Harp
+Celtic harp
+Lyre
+Zither
+Dulcimer
+Bouzouki
+Mandolin
+Balalaika
+Banjo
+Ukulele
+Charango
+Cuatro
+Vihuela
+Lute
+Oud
+Sitar
+Koto
+Shamisen
+Erhu
+Flute
+Transverse flute
+Recorder
+Oboe
+English horn
+Clarinet
+Bass clarinet
+Bassoon
+Saxophone
+Soprano saxophone
+Alto saxophone
+Tenor saxophone
+Baritone saxophone
+Trumpet
+Cornet
+Trombone
+Bass trombone
+French horn
+Tuba
+Euphonium
+Sousaphone
+Alpine horn
+Bagpipes
+Asturian bagpipes
+Galician bagpipes
+Scottish bagpipes
+Whistle
+Shawm
+Drums
+Snare drum
+Bass drum
+Tambourine
+Cymbals
+Cajon
+Bongo
+Conga
+Timbales
+Djembe
+Darbuka
+Xylophone
+Marimba
+Vibraphone
+Glockenspiel
+Tubular bells
+Hi hat
+Crash
+Ride
+Cowbell
+Claves
+Maracas
+Guiro
+Shekere
+Berimbau
+Surdo
+Castanets

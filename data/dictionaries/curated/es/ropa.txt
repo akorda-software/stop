@@ -1,0 +1,130 @@
+Camisa
+Camiseta
+Polo
+Jersey
+Sudadera
+Chaqueta
+Cazadora
+Abrigo
+Gabardina
+Trenca
+Parkas
+Plumífero
+Chaleco
+Blazer
+Americana
+Traje
+Smoking
+Frac
+Levita
+Pantalón
+Vaquero
+Tejano
+Chino
+Bermudas
+Short
+Pantalón corto
+Falda
+Falda lápiz
+Falda plisada
+Minifalda
+Maxifalda
+Vestido
+Vestido largo
+Mono
+Peto
+Jumpsuit
+Bata
+Bata de cola
+Mantón
+Manton
+Blusa
+Top
+Crop top
+Body
+Camisón
+Pijama
+Albornoz
+Batín
+Sujetador
+Braga
+Braguita
+Tanga
+Calzoncillo
+Bóxer
+Slip
+Calcetín
+Media
+Medias
+Pantis
+Leotardos
+Ligas
+Liguero
+Corsé
+Faja
+Enagua
+Combinación
+Camiseta interior
+Camiseta tirantes
+Zapatos
+Zapatillas
+Zapatillas deporte
+Deportivas
+Botas
+Botas altas
+Botines
+Botas agua
+Katiuskas
+Sandalias
+Chanclas
+Alpargatas
+Espadrilles
+Mocasines
+Náuticos
+Oxford
+Derby
+Blucher
+Brogue
+Salones
+Tacones
+Tacón alto
+Plataformas
+Cuñas
+Bailarinas
+Manoletinas
+Mules
+Zuecos
+Crocs
+Playeras
+Bambas
+Tenis
+Converse
+Vans
+Jordans
+Sneakers
+Slippers
+Zapatillas casa
+Pantuflas
+Babuchas
+Sombrero
+Gorra
+Gorro
+Boina
+Pamela
+Canotier
+Fedora
+Trilby
+Bombín
+Chistera
+Turbante
+Pañuelo
+Bandana
+Bufanda
+Fular
+Pashmina
+Chal
+Mantilla
+Peineta
+Abanico
+Guantes
+Manoplas

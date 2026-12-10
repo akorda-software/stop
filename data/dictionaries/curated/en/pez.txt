@@ -1,0 +1,130 @@
+Tuna
+Bluefin tuna
+Bonito
+Atlantic bonito
+Skipjack
+Mackerel
+Horse mackerel
+Jack mackerel
+Swordfish
+Blue marlin
+Black marlin
+White marlin
+Striped marlin
+Sailfish
+Garfish
+Flying fish
+Dolphinfish
+Amberjack
+Trevally
+Pompano
+Leerfish
+Sea bass
+European seabass
+Gilthead seabream
+Sargo
+Dentex
+Common pandora
+Red porgy
+Blackspot seabream
+Red seabream
+Couch's sea bream
+White seabream
+Salema
+Damselfish
+Corvina
+Meagre
+Croaker
+Weakfish
+Grouper
+Dusky grouper
+Perch
+European perch
+Zander
+Pikeperch
+Largemouth bass
+Smallmouth bass
+Bluegill
+Pumpkinseed
+Rock bass
+Crappie
+Sunfish
+Trout
+Brown trout
+Rainbow trout
+Brook trout
+Salmon
+Atlantic salmon
+Chinook salmon
+Coho salmon
+Pink salmon
+Sockeye salmon
+Carp
+Common carp
+Koi
+Crucian carp
+Tench
+Barbel
+Common barbel
+Chub
+European chub
+Pike
+Northern pike
+Catfish
+European catfish
+Wels catfish
+Channel catfish
+Eel
+European eel
+American eel
+Japanese eel
+Moray
+Mediterranean moray
+Conger
+European conger
+Hake
+European hake
+Cod
+Atlantic cod
+Haddock
+Saithe
+Pollack
+Whiting
+Blue whiting
+Poor cod
+Bib
+Pouting
+Shore rockling
+Mullet
+Grey mullet
+Red mullet
+Striped red mullet
+Gurnard
+Red gurnard
+Tub gurnard
+Streaked gurnard
+Alfonsino
+Splendid alfonsino
+Orange roughy
+John Dory
+Sardine
+European sardine
+Anchovy
+European anchovy
+Herring
+Atlantic herring
+Sprat
+European sprat
+Shad
+Allis shad
+Twaite shad
+Alewife
+Menhaden
+Shark
+Great white shark
+Tiger shark
+Hammerhead shark
+Bull shark
+Blue shark
+Mako shark
+Porbeagle

@@ -1,0 +1,114 @@
+Guitarra
+Guitarra española
+Guitarra eléctrica
+Guitarra acústica
+Bajo
+Bajo eléctrico
+Piano
+Piano eléctrico
+Órgano
+Órgano Hammond
+Sintetizador
+Teclado
+Clave
+Clavecín
+Celesta
+Acordeón
+Bandoneón
+Concertina
+Armónica
+Melódica
+Violín
+Viola
+Violonchelo
+Contrabajo
+Arpa
+Arpa céltica
+Lira
+Cítara
+Salterio
+Bouzouki
+Mandolina
+Balalaica
+Banjo
+Ukelele
+Charango
+Cuatro
+Tiple
+Vihuela
+Laúd
+Oud
+Sitar
+Koto
+Shamisen
+Erhu
+Flauta
+Flauta travesera
+Flauta dulce
+Oboe
+Corno inglés
+Clarinete
+Clarinete bajo
+Fagot
+Contrafagot
+Saxofón
+Saxofón soprano
+Saxofón alto
+Saxofón tenor
+Saxofón barítono
+Trompeta
+Corneta
+Trombón
+Trombón bajo
+Trompa
+Tuba
+Bombardino
+Eufonio
+Sousafón
+Trompa alpina
+Gaita
+Gaita asturiana
+Gaita gallega
+Gaita escocesa
+Whistle
+Dulzaina
+Chirimía
+Batería
+Caja
+Bombo
+Redoblante
+Tambor
+Tamboril
+Pandereta
+Pandero
+Zambomba
+Castañuelas
+Cajón
+Cajón flamenco
+Bongó
+Congas
+Tumbadoras
+Timbales
+Djembe
+Darbuka
+Xilófono
+Marimba
+Vibráfono
+Glockenspiel
+Campanas tubulares
+Platillos
+Charles
+Crash
+Ride
+Cencerro
+Agogó
+Claves
+Maracas
+Güiro
+Shekere
+Berimbau
+Pandeiro
+Surdo
+Tamborim
+Repinique
+Cuica

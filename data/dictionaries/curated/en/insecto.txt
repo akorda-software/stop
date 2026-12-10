@@ -1,0 +1,90 @@
+Bee
+Honeybee
+Carpenter bee
+Bumblebee
+Wasp
+Common wasp
+German wasp
+Hornet
+European hornet
+Asian hornet
+Ant
+Red ant
+Black ant
+Argentine ant
+Carpenter ant
+Termite
+Butterfly
+Monarch butterfly
+Swallowtail
+Apollo butterfly
+Moth
+Atlas moth
+Death-head hawkmoth
+Beetle
+Rhinoceros beetle
+Hercules beetle
+Stag beetle
+Firefly
+Ladybug
+Seven-spot ladybird
+Weevil
+Red palm weevil
+Colorado potato beetle
+Fly
+Housefly
+Fruit fly
+Tsetse fly
+Horsefly
+Mosquito
+Tiger mosquito
+Common mosquito
+Anopheles
+Midge
+Dragonfly
+Common dragonfly
+Damselfly
+Mayfly
+Earwig
+Common earwig
+Mantis
+Praying mantis
+Grasshopper
+Cricket
+Field cricket
+Mole cricket
+Locust
+Desert locust
+Cicada
+Treehopper
+Greenfly
+Aphid
+Cottony cushion scale
+Green shield bug
+Bedbug
+Water strider
+Cockroach
+American cockroach
+German cockroach
+Louse
+Head louse
+Crab louse
+Flea
+Cat flea
+Dog flea
+Tick
+Mite
+Spider
+Tarantula
+Black widow
+Wolf spider
+Scorpion
+Harvestman
+Centipede
+Millipede
+Woodlouse
+Pill bug
+Scale insect
+Strider
+Bug
+Shield bug

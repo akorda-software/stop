@@ -1,0 +1,130 @@
+Paella
+Gazpacho
+Salmorejo
+Ajoblanco
+Migas
+Gachas
+Puchero
+Cocido
+Potaje
+Caldo
+Fabada
+Callos
+Marmitako
+Suquet
+Zarzuela
+Caldereta
+Arroz negro
+Arroz caldoso
+Fideuá
+Lasaña
+Macarrones
+Espaguetis
+Raviolis
+Ñoquis
+Canelones
+Pizza
+Empanada
+Croquetas
+Buñuelos
+Churros
+Torrijas
+Natillas
+Flan
+Leche frita
+Crema catalana
+Tarta
+Bizcocho
+Magdalenas
+Sobaos
+Ensaimada
+Pan
+Barra
+Mollete
+Tortilla
+Tortilla española
+Huevos rotos
+Revuelto
+Pisto
+Escalivada
+Alioli
+Mayonesa
+Mojo picón
+Papas arrugadas
+Gofio
+Rancho
+Sancocho
+Ropa vieja
+Taco
+Burrito
+Quesadilla
+Enchilada
+Fajita
+Nachos
+Guacamole
+Arepa
+Nuggets
+Alitas
+Solomillo
+Entrecot
+Chuletón
+Rabo de toro
+Ossobuco
+Jarrete
+Jamón
+Queso
+Chorizo
+Morcilla
+Salchichón
+Butifarra
+Longaniza
+Sobrasada
+Fuet
+Lomo
+Cecina
+Lacón
+Panceta
+Pincho
+Tapa
+Ración
+Sushi
+Maki
+Nigiri
+Tempura
+Ramen
+Udon
+Gyoza
+Dim sum
+Rollito
+Curry
+Biryani
+Tandoori
+Samosa
+Naan
+Hummus
+Falafel
+Tabulé
+Cuscús
+Tajín
+Kebab
+Shawarma
+Horchata
+Helado
+Sorbete
+Turrón
+Mazapán
+Polvorones
+Mantecados
+Roscos
+Pestiños
+Bartolillos
+Huesos de santo
+Tocino de cielo
+Pan de Calatrava
+Coca
+Monas
+Bocadillo
+Sándwich
+Montado
+Tosta
+Ceviche

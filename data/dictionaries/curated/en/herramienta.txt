@@ -1,0 +1,130 @@
+Hammer
+Claw hammer
+Mallet
+Sledgehammer
+Club hammer
+Screwdriver
+Flat screwdriver
+Phillips screwdriver
+Wrench
+Adjustable wrench
+Combination wrench
+Allen key
+Torx key
+Pliers
+Cutting pliers
+Needle-nose pliers
+Pincers
+Tongs
+Vice grips
+Clamp
+G-clamp
+Jack
+Bench vice
+Saw
+Handsaw
+Jigsaw
+Circular saw
+Band saw
+Hacksaw
+Bow saw
+File
+Rasp
+Wood rasp
+Plane
+Jack plane
+Chisel
+Gouge
+Awl
+Punch
+Drill
+Hand drill
+Brace
+Drill bit
+Screwdriver bit
+Angle grinder
+Grinder
+Sander
+Polisher
+Router
+Lathe
+Welder
+Blowtorch
+Heat gun
+Glue gun
+Riveter
+Staple gun
+Nail gun
+Level
+Spirit level
+Laser level
+Plumb line
+Square
+Set square
+Ruler
+Tape measure
+Measuring tape
+Caliper
+Vernier caliper
+Micrometer
+Compass
+Protractor
+Carpenter pencil
+Marker
+Chalk line
+Axe
+Hatchet
+Hoe
+Mattock
+Shovel
+Square shovel
+Round shovel
+Pickaxe
+Pick
+Rake
+Garden rake
+Leaf rake
+Pitchfork
+Pruning shears
+Hedge shears
+Hedge trimmer
+Chainsaw
+Brush cutter
+Lawn mower
+Edge trimmer
+Leaf blower
+Garden vacuum
+Tiller
+Cultivator
+Wheelbarrow
+Bucket
+Watering can
+Hose
+Sprinkler
+Sprayer
+Ladder
+Step ladder
+Scaffold
+Workbench
+Sawhorse
+Toolbox
+Tool belt
+Gloves
+Safety glasses
+Dust mask
+Helmet
+Ear protectors
+Knee pads
+Safety boots
+Overalls
+Work clothes
+Welding mask
+Welding rods
+Gas bottle
+Wire brush
+Cutting disc
+Diamond disc
+Wood drill bit
+Metal drill bit
+Masonry drill bit
+Drill bits

@@ -1,0 +1,130 @@
+Sparrow
+Blackbird
+Thrush
+Robin
+Goldfinch
+Greenfinch
+Chaffinch
+Siskin
+Linnet
+Twite
+Redpoll
+Bullfinch
+Hawfinch
+Crossbill
+Lark
+Skylark
+Woodlark
+Crested lark
+Pipit
+Meadow pipit
+Wagtail
+White wagtail
+Wren
+Dipper
+Nightingale
+Redstart
+Black redstart
+Wheatear
+Stonechat
+Whinchat
+Flycatcher
+Spotted flycatcher
+Warbler
+Goldcrest
+Firecrest
+Tit
+Blue tit
+Great tit
+Nuthatch
+Treecreeper
+Shrike
+Crow
+Carrion crow
+Raven
+Magpie
+Jay
+Chough
+Jackdaw
+Rook
+Starling
+Hummingbird
+Woodpecker
+Kingfisher
+Hornbill
+Toucan
+Parrot
+Macaw
+Parakeet
+Lovebird
+Cockatiel
+Budgerigar
+Canary
+Finch
+Swallow
+Barn swallow
+Swift
+Martin
+Sand martin
+Chickadee
+Myna
+Oriole
+Honeyeater
+Quail
+Partridge
+Red-legged partridge
+Francolin
+Pheasant
+Peafowl
+Peacock
+Argus
+Turkey
+Grouse
+Ptarmigan
+Capercaillie
+Razorbill
+Guillemot
+Puffin
+Atlantic puffin
+Auk
+Little auk
+Murre
+Murrelet
+Auklet
+Heron
+Grey heron
+Egret
+Great egret
+Bittern
+Stork
+White stork
+Black stork
+Ibis
+Glossy ibis
+Spoonbill
+Flamingo
+Greater flamingo
+Crane
+Common crane
+Rail
+Water rail
+Coot
+Moorhen
+Jacana
+Oystercatcher
+Avocet
+Stilt
+Plover
+Ringed plover
+Lapwing
+Sandpiper
+Snipe
+Common snipe
+Woodcock
+Godwit
+Black-tailed godwit
+Curlew
+Whimbrel
+Turnstone
+Knot
+Dunlin

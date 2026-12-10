@@ -1,0 +1,113 @@
+Water
+Sparkling water
+Juice
+Orange juice
+Lemonade
+Horcheta
+Slush
+Smoothie
+Milkshake
+Coffee
+Latte
+Cappuccino
+Espresso
+Americano
+Irish coffee
+Mocha
+Decaf
+Tea
+Green tea
+Black tea
+Red tea
+White tea
+Chamomile
+Linden tea
+Mint tea
+Mate
+Hot chocolate
+Cocoa
+Milk
+Kefir
+Soft drink
+Soda
+Cola
+Fanta
+Sprite
+Tonic
+Ginger ale
+Bitter
+Vermouth
+Sangria
+Shandy
+Beer
+Mahou
+Alhambra
+Cruzcampo
+San Miguel
+Estrella Galicia
+Moritz
+Heineken
+Corona
+Guinness
+Paulaner
+Wine
+Red wine
+White wine
+Rose wine
+Rioja
+Ribera del Duero
+Toro
+Priorat
+Albarino
+Rueda
+Cava
+Champagne
+Prosecco
+Txakoli
+Cider
+Cognac
+Brandy
+Whisky
+Scotch whisky
+Bourbon
+Rum
+Moonshine
+Anise
+Liqueur
+Baileys
+Amaretto
+Cointreau
+Jagermeister
+Campari
+Aperol
+Gin
+Gin tonic
+Vodka
+Tequila
+Mezcal
+Pisco
+Cachaca
+Caipirinha
+Mojito
+Daiquiri
+Margarita
+Pina colada
+Bloody Mary
+Cuba libre
+Martini
+Manhattan
+Negroni
+Old Fashioned
+Moscow Mule
+Pisco sour
+Sherry
+Fino
+Manzanilla
+Amontillado
+Oloroso
+Pedro Ximenez
+Moscatel
+Malaga
+Montilla
+Must
+Chocolate

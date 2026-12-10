@@ -1,0 +1,130 @@
+Shirt
+T-shirt
+Polo
+Sweater
+Hoodie
+Jacket
+Coat
+Raincoat
+Trench coat
+Puffer jacket
+Vest
+Blazer
+Suit
+Tuxedo
+Tailcoat
+Trousers
+Jeans
+Chinos
+Bermuda shorts
+Shorts
+Skirt
+Pencil skirt
+Pleated skirt
+Mini skirt
+Maxi skirt
+Dress
+Long dress
+Jumpsuit
+Overalls
+Blouse
+Top
+Crop top
+Bodysuit
+Nightgown
+Pyjamas
+Bathrobe
+Bra
+Panties
+Thong
+Underpants
+Boxers
+Briefs
+Socks
+Stockings
+Tights
+Garter
+Corset
+Petticoat
+Undershirt
+Tank top
+Shoes
+Sneakers
+Trainers
+Sport shoes
+Boots
+High boots
+Ankle boots
+Rain boots
+Sandals
+Flip flops
+Espadrilles
+Loafers
+Boat shoes
+Oxford shoes
+Derby shoes
+Brogue
+Pumps
+High heels
+Platforms
+Wedges
+Ballet flats
+Mules
+Clogs
+Slippers
+Cap
+Hat
+Beanie
+Beret
+Sun hat
+Fedora
+Trilby
+Bowler hat
+Top hat
+Turban
+Scarf
+Bandana
+Shawl
+Veil
+Mantilla
+Fan
+Gloves
+Mittens
+Belt
+Tie
+Bow tie
+Suspenders
+Cufflinks
+Watch
+Bracelet
+Necklace
+Earrings
+Ring
+Brooch
+Medal
+Cross
+Rosary
+Glasses
+Sunglasses
+Monocle
+Handbag
+Clutch
+Wallet
+Billfold
+Coin purse
+Backpack
+Shoulder bag
+Tote bag
+Shopper
+Suitcase
+Briefcase
+Travel bag
+Fanny pack
+Duffel bag
+Umbrella
+Parasol
+Walking stick
+Crutch
+Oxford
+Swimsuit
+Bikini

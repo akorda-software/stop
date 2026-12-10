@@ -1,0 +1,130 @@
+Paella
+Gazpacho
+Salmorejo
+Stew
+Fabada
+Callos
+Marmitako
+Fish stew
+Black rice
+Noodles
+Lasagna
+Macaroni
+Spaghetti
+Ravioli
+Gnocchi
+Pizza
+Empanada
+Croquettes
+Fritters
+Churros
+French toast
+Custard
+Flan
+Cake
+Sponge cake
+Muffins
+Bread
+Baguette
+Omelette
+Spanish omelette
+Scrambled eggs
+Fried eggs
+Ratatuille
+Alioli
+Mayonnaise
+Mojo sauce
+Wrinkled potatoes
+Taco
+Burrito
+Quesadilla
+Enchilada
+Fajita
+Nachos
+Guacamole
+Arepa
+Nuggets
+Wings
+Tenderloin
+Entrecote
+T-bone steak
+Oxtail
+Ham
+Cheese
+Chorizo
+Black pudding
+Salami
+Sausage
+Sausage roll
+Pork loin
+Cured beef
+Skewer
+Snack
+Sushi
+Maki
+Nigiri
+Tempura
+Ramen
+Udon
+Gyoza
+Dim sum
+Spring roll
+Curry
+Biryani
+Tandoori
+Samosa
+Naan
+Hummus
+Falafel
+Couscous
+Tagine
+Kebab
+Shawarma
+Ice cream
+Sorbet
+Nougat
+Marzipan
+Shortbread
+Doughnut
+Sandwich
+Toast
+Ceviche
+Carpaccio
+Tartar
+Sashimi
+Pad thai
+Satay
+Beans
+Suckling lamb
+Suckling pig
+Veal
+Wild boar
+Venison
+Hake
+Cod
+Sea bass
+Sea bream
+Tuna
+Bonito
+Sardine
+Anchovy
+Trout
+Salmon
+Turbot
+Sole
+Mullet
+Grouper
+Squid
+Octopus
+Cuttlefish
+Prawns
+Langoustine
+Lobster
+Crab
+Spider crab
+Goose barnacle
+Mussels
+Clams
+Oysters
+Scallops
+Cockles

@@ -1,0 +1,114 @@
+Oak
+Holm oak
+Cork oak
+Pyrenean oak
+Portuguese oak
+Beech
+Chestnut
+Walnut
+Hazel
+Birch
+Alder
+Poplar
+Black poplar
+Willow
+White willow
+Elm
+Ash
+Maple
+Sycamore
+Linden
+Lime
+Olive
+Wild olive
+Carob
+Strawberry tree
+Mastic
+Kermes oak
+Juniper
+Savin juniper
+Yew
+Pine
+Stone pine
+Aleppo pine
+Black pine
+Scots pine
+Fir
+Spanish fir
+Spruce
+Larch
+Cedar
+Cypress
+Redwood
+Eucalyptus
+Acacia
+Mimosa
+Tree of heaven
+Jacaranda
+Tipuana
+Floss silk tree
+Ceiba
+Tamarind
+Broom
+Heather
+Elder
+Viburnum
+Laurustinus
+Privet
+Jasmine
+Lilac
+Palm
+Date palm
+Canary palm
+Coconut
+Dwarf fan palm
+Mangrove
+Baobab
+Kapok
+Tabebuia
+Guaiacum
+Royal poinciana
+Mesquite
+Apple
+Pear
+Quince
+Medlar
+Plum
+Cherry
+Sour cherry
+Peach
+Apricot
+Sloe
+Almond
+Fig
+Mulberry
+Pomegranate
+Persimmon
+Mango
+Papaya
+Avocado
+Cherimoya
+Guava
+Orange
+Mandarin
+Lemon
+Grapefruit
+Grape
+Vine
+Bay laurel
+Rowan
+Hawthorn
+Dogwood
+Pistachio
+Cashew
+Laurel
+Wax myrtle
+Tree heath
+Holly
+Vine maple
+Snowy mespilus
+Service tree
+Wild service tree
+Spindle
+Cornelian cherry
+Tulip tree

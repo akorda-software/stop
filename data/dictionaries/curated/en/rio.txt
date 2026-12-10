@@ -1,0 +1,130 @@
+Ebro
+Duero
+Tagus
+Guadiana
+Guadalquivir
+Segura
+Jucar
+Turia
+Mino
+Sil
+Ter
+Llobregat
+Segre
+Cinca
+Aragon
+Arga
+Pisuerga
+Esla
+Tormes
+Jarma
+Manzanares
+Henares
+Alagon
+Tietar
+Genil
+Guadalimar
+Guadalhorce
+Mundo
+Cabriel
+Amazon
+Orinoco
+Parana
+Paraguay
+Uruguay
+Sao Francisco
+Magdalena
+Mississippi
+Missouri
+Colorado
+Columbia
+Yukon
+Mackenzie
+Saint Lawrence
+Danube
+Rhine
+Seine
+Loire
+Rhone
+Thames
+Tiber
+Po
+Volga
+Don
+Dnieper
+Vistula
+Oder
+Elbe
+Meuse
+Garonne
+Saone
+Sava
+Tisza
+Inn
+Main
+Moselle
+Severn
+Oka
+Kama
+Moldau
+Neckar
+Yangtze
+Yellow River
+Mekong
+Ganges
+Brahmaputra
+Indus
+Nile
+Niger
+Congo
+Zambezi
+Limpopo
+Orange
+Kasai
+Ubangi
+Benue
+Volta
+Senegal
+Mediterranean
+Atlantic
+Pacific
+Caribbean
+Aegean
+Adriatic
+Ionian
+Tyrrhenian
+Balearic
+Alboran
+Vizcaya
+Black Sea
+Red Sea
+Dead Sea
+Caspian Sea
+Baltic Sea
+North Sea
+Sargasso Sea
+Ohio
+Arkansas
+Rio Grande
+Bravo
+Snake
+Fraser
+Nelson
+Tocantins
+Araguaia
+Xingu
+Tapajos
+Madeira
+Ucayali
+Maranon
+Huallaga
+Napo
+Negro River
+Iguazu
+Tiete
+Velhas
+Guaviare
+Meta
+Apure
+Cauca
+Atrato

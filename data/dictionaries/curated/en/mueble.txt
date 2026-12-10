@@ -1,0 +1,130 @@
+Sofa
+Armchair
+Chair
+Stool
+Bench
+Pouffe
+Table
+Dining table
+Coffee table
+Side table
+Nightstand
+Desk
+Dresser
+Sideboard
+Cupboard
+Display cabinet
+Bookcase
+Shelf
+Wardrobe
+Closet
+Walk-in closet
+Shoe rack
+Coat rack
+Mirror
+Picture
+Lamp
+Floor lamp
+Ceiling lamp
+Wall lamp
+Spotlight
+Desk lamp
+Fireplace
+Stove
+Radiator
+Air conditioner
+Fan
+Heater
+Boiler
+Water heater
+Bed
+Bunk bed
+Trundle bed
+Divan base
+Mattress
+Pillow
+Cushion
+Blanket
+Duvet
+Bedspread
+Sheet
+Fitted sheet
+Duvet cover
+Headboard
+Canopy
+Mosquito net
+Crib
+Changing table
+High chair
+Playpen
+Stroller
+Car seat
+Fridge
+Refrigerator
+Freezer
+Washing machine
+Dryer
+Dishwasher
+Oven
+Microwave
+Ceramic hob
+Induction hob
+Hob
+Cooker hood
+Extractor
+Sink
+Tap
+Countertop
+Kitchen unit
+Island
+Bar
+Bar stools
+Pantry
+Spice rack
+Bread box
+Fruit bowl
+Wine rack
+Coffee maker
+Toaster
+Blender
+Juicer
+Kettle
+Iron
+Vacuum cleaner
+Broom
+Mop
+Bucket
+Duster
+Clothes horse
+Ironing board
+Vacuum
+Robot vacuum
+Television
+Remote control
+Speaker
+Soundbar
+Home cinema
+Projector
+Screen
+Console
+Video game
+Computer
+Laptop
+Keyboard
+Mouse
+Mouse mat
+Monitor
+Printer
+Scanner
+Speakers
+Headphones
+Microphone
+Webcam
+Router
+Modem
+Hard drive
+USB stick
+Charger
+Power strip
+Extension cord
+Socket

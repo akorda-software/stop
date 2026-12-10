@@ -1,0 +1,130 @@
+Sofá
+Sillón
+Butaca
+Silla
+Taburete
+Banco
+Banco corrido
+Puf
+Mesa
+Mesa comedor
+Mesa centro
+Mesa auxilio
+Mesa noche
+Mesilla
+Mesita
+Escritorio
+Toca
+Tocador
+Cómoda
+Cajonera
+Aparador
+Bufete
+Alacena
+Vitrina
+Librería
+Estantería
+Balda
+Leja
+Armario
+Ropero
+Guardarropa
+Vestidor
+Zapatero
+Perchero
+Paragüero
+Espejo
+Cuadro
+Lámpara
+Lámpara pie
+Lámpara techo
+Aplique
+Foco
+Flexo
+Plafón
+Chimenea
+Estufa
+Radiador
+Aire acondicionado
+Ventilador
+Calefactor
+Caldera
+Termo
+Cama
+Litera
+Litera triple
+Cama nido
+Canapé
+Somier
+Colchón
+Almohada
+Cojín
+Manta
+Edredón
+Nórdico
+Colcha
+Sábana
+Bajera
+Encimera
+Funda nórdica
+Funda almohada
+Cabecero
+Cabecera
+Piecero
+Dosel
+Mosquitera
+Cuna
+Moises
+Cambiador
+Trona
+Parque
+Andador
+Silla paseo
+Carrito
+Silla coche
+Moisés
+Nevera
+Frigorífico
+Congelador
+Arcón
+Lavadora
+Secadora
+Lavavajillas
+Horno
+Microondas
+Vitrocerámica
+Inducción
+Placa
+Campana
+Extractor
+Fregadero
+Grifo
+Mueble cocina
+Isla
+Barra
+Taburetes
+Vajillero
+Platero
+Especiero
+Cubertero
+Panera
+Frutero
+Vinoteca
+Botellero
+Cafetera
+Tostadora
+Batidora
+Licuadora
+Exprimidor
+Hervidor
+Plancha
+Aspiradora
+Escoba
+Fregona
+Recogedor
+Plumero
+Cubo
+Lejía
+Detergente
+Suavizante
+Tendedero
